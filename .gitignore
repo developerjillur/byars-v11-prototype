@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Editor / OS junk
+*.swp
+.idea/
+.vscode/
+Thumbs.db
+
+# Local design-reference + client data (NOT used at runtime by Homepage.html / Shop.html / PDP-table-knife.html)
+# uploads/ contains the client product CSV + design brief MDs + reference images
+uploads/
+
+# Playwright test artefacts
+.playwright-mcp/
+
+# Node, just in case
+node_modules/
+npm-debug.log
+
+# Local logs
+*.log
